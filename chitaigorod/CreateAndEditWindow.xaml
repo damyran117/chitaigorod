@@ -1,0 +1,99 @@
+﻿<Window x:Class="chitaigorod.CreateAndEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Товар" Height="750" Width="450"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        Background="{StaticResource MainBackground}"
+        FontFamily="Comic Sans MS">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+      
+                <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <!-- Артикул -->
+            <TextBlock Grid.Row="0" Text="Артикул:" Margin="0,5"/>
+            <TextBox Grid.Row="1" x:Name="txtId" IsEnabled="False" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Название -->
+            <TextBlock Grid.Row="2" Text="Название:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="3" x:Name="txtTitle" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Автор -->
+            <TextBlock Grid.Row="4" Text="Автор:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="5" x:Name="txtAuthor" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Жанр -->
+            <TextBlock Grid.Row="6" Text="Жанр:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="7" x:Name="txtGenre" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Цена -->
+            <TextBlock Grid.Row="8" Text="Цена:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="9" x:Name="txtPrice" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Количество на складе -->
+            <TextBlock Grid.Row="10" Text="Количество на складе:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="11" x:Name="txtQuantity" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Скидка (%) -->
+            <TextBlock Grid.Row="12" Text="Скидка (%):" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="13" x:Name="txtDiscount" Background="{StaticResource AdditionalBackground}" 
+                    Height="30" Margin="0,2"/>
+
+            <!-- Описание -->
+            <TextBlock Grid.Row="14" Text="Описание:" Margin="0,10,0,5"/>
+            <TextBox Grid.Row="15" x:Name="txtDescription" Background="{StaticResource AdditionalBackground}" 
+                    Height="80" TextWrapping="Wrap" AcceptsReturn="True" Margin="0,2"/>
+
+            <!-- Фото (путь файла) -->
+            <TextBlock Grid.Row="16" Text="Фото (путь файла):" Margin="0,10,0,5"/>
+            <Grid Grid.Row="17" Margin="0,2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBox x:Name="txtCoverImage" Background="{StaticResource AdditionalBackground}" 
+                        Height="30" Margin="0,0,5,0"/>
+                <Button Grid.Column="1" Content="Обзор" Click="BtnBrowse_Click" Width="80" Height="30"
+                       Background="{StaticResource AccentColor}" Foreground="White"
+                       BorderThickness="0" Cursor="Hand"/>
+            </Grid>
+
+            <!-- Кнопки -->
+            <Grid Grid.Row="18" Margin="0,20,0,10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+                <Button Grid.Column="0" Content="Сохранить" Click="BtnSave_Click" Height="35" 
+                       Style="{StaticResource AccentButton}" Margin="0,0,5,0"/>
+                <Button Grid.Column="1" Content="Отмена" Click="BtnCancel_Click" Height="35" 
+                       Background="Red" Foreground="White" BorderThickness="0" 
+                       Cursor="Hand" Margin="5,0,0,0"/>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</Window>

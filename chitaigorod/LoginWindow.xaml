@@ -1,0 +1,88 @@
+﻿<Window x:Class="chitaigorod.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Авторизация" 
+        Height="450" 
+        Width="400"
+        WindowStartupLocation="CenterScreen"
+        Background="#FFFFFF">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="100"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок с логотипом -->
+        <StackPanel Grid.Row="0" VerticalAlignment="Center" HorizontalAlignment="Center">
+            <TextBlock Text="📚 ЧитайГород" 
+                       FontSize="28" 
+                       FontWeight="Bold" 
+                       Foreground="#546F94"
+                       HorizontalAlignment="Center" 
+                       Margin="0,0,0,10"/>
+            <TextBlock Text="Авторизация" 
+                       FontSize="24" 
+                       FontWeight="Bold"
+                       Foreground="#546F94"
+                       HorizontalAlignment="Center"/>
+        </StackPanel>
+
+        <!-- Форма входа -->
+        <StackPanel Grid.Row="1" 
+                    VerticalAlignment="Top" 
+                    HorizontalAlignment="Center" 
+                    Width="300"
+                    Margin="0,20,0,0">
+            
+            <TextBlock Text="Логин:" 
+                       Margin="0,0,0,5"
+                       FontSize="14"
+                       FontWeight="Bold"/>
+            <TextBox x:Name="txtLogin" 
+                     Height="35" 
+                     Margin="0,0,0,15"
+                     FontSize="14"
+                     Padding="5,0,0,0"
+                     BorderBrush="#ABCFCE"
+                     BorderThickness="1"/>
+
+            <TextBlock Text="Пароль:" 
+                       Margin="0,0,0,5"
+                       FontSize="14"
+                       FontWeight="Bold"/>
+            <PasswordBox x:Name="txtPassword" 
+                         Height="35" 
+                         Margin="0,0,0,20"
+                         FontSize="14"
+                         Padding="5,0,0,0"
+                         BorderBrush="#ABCFCE"
+                         BorderThickness="1"/>
+
+            <!-- Кнопка Войти -->
+            <Button x:Name="btnLogin" 
+                    Content="Войти" 
+                    Height="40" 
+                    Click="BtnLogin_Click"
+                    Background="#546F94" 
+                    Foreground="White"
+                    FontSize="16"
+                    FontWeight="Bold"
+                    Margin="0,0,0,10"
+                    BorderThickness="0"
+                    Cursor="Hand"/>
+
+            <!-- Кнопка Войти как гость -->
+            <Button x:Name="btnGuest" 
+                    Content="Войти как гость" 
+                    Height="40" 
+                    Click="BtnGuest_Click"
+                    Background="#ABCFCE" 
+                    Foreground="#546F94"
+                    FontSize="16"
+                    FontWeight="Bold"
+                    BorderThickness="0"
+                    Cursor="Hand"/>
+        </StackPanel>
+    </Grid>
+</Window>

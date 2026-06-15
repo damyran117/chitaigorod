@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="9436aa6fb6514703936b715f2e1f044a" Name="Diagram1">
+        <EntityTypeShape EntityType="db_chitaigorodModel.Category" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.Order" Width="1.5" PointX="3" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.OrderStatus" Width="1.5" PointX="0.75" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.Product" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.ProductInOrder" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.Provider" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.Role" Width="1.5" PointX="1.5" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.Unit" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="db_chitaigorodModel.User" Width="1.5" PointX="0.75" PointY="11.5" IsExpanded="true" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__Product__Categor__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__Order__StatusId__5165187F" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__Order__UserId__5070F446" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__ProductIn__Order__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__Product__Provide__4222D4EF" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__Product__UnitId__4316F928" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__ProductIn__Produ__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="db_chitaigorodModel.FK__User__RoleId__48CFD27E" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
